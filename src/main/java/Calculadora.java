@@ -1,0 +1,7 @@
+public class Calculadora {
+
+    public void calcular(Impuesto impuesto) {
+        System.out.println("Calculando impuesto de $" + impuesto.getMonto() +
+                           " para " + impuesto.getContribuyente().getNombre());
+    }
+}
